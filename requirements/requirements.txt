@@ -1,0 +1,8 @@
+Requirements to DOTATRACKER app:
+
+Exceptions requirements:
+Starting rating and current rating needs to be numeric
+Hero needs to be text-only
+
+Ideas:
+Create DB with dota2 heroes to check whether that hero is in Dota2
