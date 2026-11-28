@@ -1,7 +1,10 @@
 module com.example.fxdotatracker {
+
     requires javafx.controls;
     requires javafx.fxml;
     requires javafx.web;
+
+    requires jdk.httpserver;
 
     requires org.controlsfx.controls;
     requires com.dlsc.formsfx;
